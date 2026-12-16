@@ -81,4 +81,4 @@ tools/            early standalone flight and Tavily tools
 
 ## License
 
-MIT
+Apache-2.0
